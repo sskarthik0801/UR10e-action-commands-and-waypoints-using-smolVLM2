@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw pictures: shipped compressed in pictures.zip instead
+incoming/
+samples/
+*.jpg
+*.jpeg
+*.bmp
+
+# Generated output / logs
+results/
+setup.log
+gripper_log.jsonl
+measure_result.json
+*.bak

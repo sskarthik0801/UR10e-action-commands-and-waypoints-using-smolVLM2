@@ -1,0 +1,10 @@
+# PyTorch: install first from the CUDA 12.8 index (RTX 50-series), see setup.sh
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+transformers>=4.50
+accelerate
+pillow
+num2words
+pyftpdlib
+numpy
+opencv-python
+ur_rtde
